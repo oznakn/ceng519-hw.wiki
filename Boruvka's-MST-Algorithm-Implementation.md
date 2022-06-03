@@ -19,7 +19,7 @@ Since the states are switched, some sections of the algorithm run on the server-
 
 Due to this state implementation, the complexity of the algorithm increased from `O(E log V)` to `O(V^2)`.
 
-## Input Data
+## Input Data
 
 For the Microsoft EVA compiler, the input values must be given as a flat float array. The array size is fixed, and cannot be changed. Moreover, since the different sections of the algorithm run both on the server and client-side, we need to implement a mechanism to ensure that the input and outputs are adjusted themselves correctly.
 
